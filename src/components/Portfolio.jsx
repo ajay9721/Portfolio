@@ -1,227 +1,64 @@
 import React from "react";
 
-function PortFolio() {
-  const cardItem = [
+function Projects() {
+  const projectItems = [
     {
-      id: 0,
-      name: "RudraStyles — Clothing Brand Website",
+      name: "Production Line Setup for CCM",
       description:
-        "Developed a modern clothing brand e-commerce website with product showcase, responsive UI, custom design sections, and smooth navigation.",
-      techStack: ["React.js", "Tailwind CSS", "JavaScript", "Vercel"],
-      link: "https://github.com/uttam9721/rudraStyles",
-      demo: "https://rudraStyles.vercel.app/",
-      featured: true,
+        "Established new manufacturing lines for camera module assembly with layout planning and defect control.",
     },
     {
-      id: 1,
-      name: "Food Ordering App",
+      name: "Process Improvement Initiative",
       description:
-        "Full-stack food delivery web app built with MERN stack, cart, payments, admin dashboard and Stripe integration.",
-      techStack: ["React", "Node.js", "MongoDB", "Stripe"],
-      link: "https://github.com/uttam9721/Restaurant",
-      demo: "",
-      featured: true,
+        "Implemented Kaizen techniques to improve productivity and reduce defect rate.",
     },
     {
-      id: 2,
-      name: "E-Learning Platform",
+      name: "New Product Launch Support",
       description:
-        "MERN stack e-learning app with authentication, Stripe payments and admin CRUD panel.",
-      techStack: ["React", "MongoDB", "Stripe", "Clerk"],
-      link: "https://github.com/uttam9721/E-Learning",
-      demo: "",
-      featured: true,
+        "Coordinated teams during new product introduction and mass production transition.",
     },
     {
-      id: 3,
-      name: "CodeView - Code Editor",
+      name: "Quality Risk Analysis",
       description:
-        "Online code editor with syntax highlighting, autocomplete and theme switching.",
-      techStack: ["React", "Tailwind", "Node", "Express", "CodeMirror"],
-      link: "https://github.com/uttam9721/CodeView_collegeProject",
-      demo: "",
+        "Identified quality risk points and executed improvement plans.",
     },
-    {
-      id: 4,
-      name: "CryptoPlace",
-      description:
-        "Cryptocurrency tracking platform with real-time charts and Firebase authentication.",
-      techStack: ["React", "Chart.js", "Tailwind", "Firebase"],
-      link: "https://coin-weld-zeta.vercel.app/",
-      demo: "https://coin-weld-zeta.vercel.app/",
-    },
-    {
-      id: 5,
-      name: "PetWorld",
-      description:
-        "Full-stack pet adoption platform with JWT authentication and MERN backend.",
-      techStack: ["React", "Node", "Express", "MongoDB", "JWT"],
-      link: "https://github.com/uttam9721/petWord",
-      demo: "",
-    },
-    {
-      id: 6,
-      name: "Modexa - E-Commerce",
-      description:
-        "Full-stack ecommerce platform with authentication, cart system and Stripe payment integration.",
-      techStack: ["React", "Node", "MongoDB", "JWT", "Stripe"],
-      link: "https://github.com/uttam9721/Modexa",
-      demo: "",
-    },
-    {
-      id: 7,
-      name: "FloraVision",
-      description:
-        "Modern plant shop website with elegant UI and animations.",
-      techStack: ["React", "Tailwind", "JavaScript"],
-      link: "https://floravision-pied.vercel.app/",
-      demo: "https://floravision-pied.vercel.app/",
-    },
-    {
-      id: 8,
-      name: "MyShop",
-      description:
-        "Responsive e-commerce UI with product listing and cart system.",
-      techStack: ["React", "Tailwind", "JavaScript"],
-      link: "https://my-shop-ten-mauve.vercel.app/",
-      demo: "https://my-shop-ten-mauve.vercel.app/",
-    },
-    {
-  id: 9,
-  name: "PetWorld — Pet Adoption Platform",
-  description:
-    "Full-stack pet adoption platform with authentication, protected routes, cart system, address management, and MERN backend deployed on Render with Vercel frontend.",
-  techStack: ["React", "Node.js", "Express", "MongoDB", "JWT", "Render", "Vercel"],
-  link: "https://github.com/uttam9721/petWord",
-  demo: "https://pet-word.vercel.app/",
-  featured: true,
-}
   ];
-
-  const openLink = (url) => window.open(url, "_blank");
 
   return (
     <section
       id="Projects"
       className="relative min-h-screen overflow-hidden 
-      bg-gradient-to-br from-[#020617] via-[#020617] to-[#030014] 
+      bg-gradient-to-br from-[#020617] via-[#030014] to-[#050022] 
       text-white py-20"
     >
-      {/* ===== Glow ===== */}
-      <div className="absolute w-[500px] h-[500px] 
-      bg-green-500/20 blur-[120px] top-1/2 left-1/2 
-      -translate-x-1/2 -translate-y-1/2"></div>
-
-      {/* ===== Grid ===== */}
-      <div className="absolute inset-0 
-      bg-[linear-gradient(#0ea5e91a_1px,transparent_1px),
-      linear-gradient(90deg,#0ea5e91a_1px,transparent_1px)] 
-      bg-[size:60px_60px]"></div>
-
       <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8">
 
-        {/* ===== Title ===== */}
-        {/* <h1
-          className="text-4xl font-bold text-center mb-2
-          bg-gradient-to-r from-[#1d4ed8] via-[#22c55e] to-[#facc15]
-          bg-clip-text text-transparent"
-        >
-          My Projects
-        </h1> */}
-         <h1 className="text-4xl font-bold mb-10 text-center">
-  My{" "}
-  <span
-    className="bg-gradient-to-r from-[#1d4ed8] via-[#22c55e] to-[#facc15] 
-    bg-clip-text text-transparent"
-  >
-    Projects
-  </span>
-</h1>
+        <h1 className="text-4xl font-bold mb-10 text-center">
+          Key{" "}
+          <span className="bg-gradient-to-r from-purple-400 to-cyan-400 
+          bg-clip-text text-transparent">
+            Projects
+          </span>
+        </h1>
 
-        <p className="text-center text-gray-400 mb-12">
-          Some of my featured full stack and frontend projects
-        </p>
-
-        {/* ===== Projects Grid ===== */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-
-          {cardItem.map((item) => (
+          {projectItems.map((item, index) => (
             <div
-              key={item.id}
+              key={index}
               className="bg-white/10 backdrop-blur-md 
               border border-white/10 rounded-xl p-6 
               hover:bg-white/20 hover:-translate-y-2 
               transition duration-300 shadow-lg"
             >
-
-              {/* Featured Badge */}
-              {item.featured && (
-                <span className="bg-green-500/90 text-white text-xs px-3 py-1 rounded-full">
-                  Featured
-                </span>
-              )}
-
-              {/* Title */}
-              <h2
-                className="text-xl font-bold mt-3
-                bg-gradient-to-r from-[#1d4ed8] via-[#22c55e] to-[#facc15]
-                bg-clip-text text-transparent"
-              >
+              <h2 className="text-xl font-bold text-purple-300">
                 {item.name}
               </h2>
 
-              {/* Description */}
-              <p className="text-gray-300 text-sm mt-2">
+              <p className="text-gray-300 text-sm mt-3">
                 {item.description}
               </p>
-
-              {/* Tech Stack */}
-              <div className="flex flex-wrap gap-2 mt-4">
-                {item.techStack.map((tech, i) => (
-                  <span
-                    key={i}
-                    className="bg-white/10 border border-white/10 
-                    text-gray-200 text-xs px-3 py-1 rounded-full"
-                  >
-                    {tech}
-                  </span>
-                ))}
-              </div>
-
-              {/* ===== Buttons ===== */}
-              <div className="flex gap-3 mt-6 flex-wrap">
-
-                {/* Live Demo Button */}
-                {item.demo && (
-                  <button
-                    onClick={() => openLink(item.demo)}
-                    className="px-5 py-2 rounded-lg font-medium text-black
-                    bg-gradient-to-r from-[#1d4ed8] via-[#22c55e] to-[#facc15]
-                    hover:brightness-110 hover:scale-105
-                    transition duration-300 shadow-lg"
-                  >
-                    Live Demo
-                  </button>
-                )}
-
-                {/* Source Code Button */}
-                <button
-                  onClick={() => openLink(item.link)}
-                  className="px-5 py-2 rounded-lg font-medium text-white
-                  border border-transparent
-                  bg-[linear-gradient(#020617,#020617),linear-gradient(90deg,#1d4ed8,#22c55e,#facc15)]
-                  bg-origin-border bg-clip-padding
-                  hover:brightness-110 hover:scale-105
-                  transition duration-300"
-                >
-                  Source Code
-                </button>
-
-              </div>
-
             </div>
           ))}
-
         </div>
 
       </div>
@@ -229,4 +66,4 @@ function PortFolio() {
   );
 }
 
-export default PortFolio;
+export default Projects;
